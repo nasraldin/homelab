@@ -3,9 +3,9 @@
   "lab-home-pve01": "nasraldin/lab-home-pve01",
   "cloudflare-tunnel": "nasraldin/cloudflare-tunnel",
   "homebrew/homebrew-tools": "nasraldin/homebrew-tools",
-  "vault": "https://gitlab.ajrly.app/homelab/vault.git",
-  "homelab-cluster-infra": "https://gitlab.ajrly.app/homelab/homelab-cluster-infra.git",
-  "homelab-platform-services": "https://gitlab.ajrly.app/homelab/homelab-platform-services.git",
-  "pipeline-templates": "https://gitlab.ajrly.app/homelab/pipeline-templates.git",
-  "ajrly-k8s-deployments": "https://gitlab.ajrly.app/homelab/ajrly-k8s-deployments.git"
+  "vault": "https://gitlab.nasraldin.com/homelab/vault.git",
+  "homelab-cluster-infra": "https://gitlab.nasraldin.com/homelab/homelab-cluster-infra.git",
+  "homelab-platform-services": "https://gitlab.nasraldin.com/homelab/homelab-platform-services.git",
+  "pipeline-templates": "https://gitlab.nasraldin.com/homelab/pipeline-templates.git",
+  "postgres": "https://gitlab.nasraldin.com/homelab/postgres.git"
 }

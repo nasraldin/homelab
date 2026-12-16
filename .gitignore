@@ -1,6 +1,6 @@
 # Nested repos — each has its own git remote; never track them here.
 # Active (see repos.json):
-ajrly-k8s-deployments/
+postgres/
 ajrly-web-api/
 cloudflare-tunnel/
 homelab-cluster-infra/

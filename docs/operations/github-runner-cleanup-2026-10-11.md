@@ -79,7 +79,7 @@ bounded 3Gi container allocation for other clients.
   The user's active platform checkout and unrelated OpenClaw/artifact work were preserved.
 - [Vault MR22](https://gitlab.nasraldin.com/homelab/vault/-/merge_requests/22), revision767362a.
 - [Infrastructure MR16](https://gitlab.nasraldin.com/homelab/homelab-cluster-infra/-/merge_requests/16), revision `ab8a687`.
-- [Deployments MR7](https://gitlab.nasraldin.com/homelab/ajrly-k8s-deployments/-/merge_requests/7), revision964972e.
+- [Deployments MR7](https://gitlab.nasraldin.com/homelab/postgres/-/merge_requests/7), revision964972e.
 - [Legacy web-api PR22](https://github.com/ajrly/web-api/pull/22), revision2bac56a.
 
 The unnecessary GitHub templates PR1 was closed and our unmerged GitHub branch

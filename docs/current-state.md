@@ -47,7 +47,7 @@ Why one control plane, and how etcd is backed up:
 | `vault`                     | GitLab | GitLab CI variables + Infisical reconciliation                                           |
 | `homelab-cluster-infra`     | GitLab | Talos VMs, machine config, upgrades, etcd backups                                        |
 | `homelab-platform-services` | GitLab | Cilium, gateway, certs, storage, observability, Harbor, CI runners, shared data services |
-| `ajrly-k8s-deployments`     | GitLab | Ajrly application databases and workloads                                                |
+| `postgres`     | GitLab | Shared PostgreSQL databases and poolers                                                |
 | `pipeline-templates`        | GitLab | Shared GitLab CI templates                                                               |
 | `cloudflare-tunnel`         | GitHub | Proxmox-side tunnel config (read by `vault`)                                             |
 
