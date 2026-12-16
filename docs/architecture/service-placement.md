@@ -165,7 +165,7 @@ Workloads managed by `lab-home-gitops` use a **few purpose-grouped namespaces**
 | Namespace       | Examples                                               |
 | --------------- | ------------------------------------------------------ |
 | `ai-tools`      | n8n, LibreChat, LiteLLM, OpenClaw                      |
-| `observability` | Prometheus, Grafana, Loki, Tempo, OTel                 |
+| `observability` | Prometheus, Grafana, Loki, Alloy                       |
 | `database`      | CNPG Postgres + Redis/RabbitMQ/MariaDB operators       |
 | `artifacts`     | Harbor, Verdaccio                                      |
 | `storage`       | Longhorn                                               |
