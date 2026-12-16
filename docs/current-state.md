@@ -26,7 +26,7 @@ Envoy Gateway; the canonical domain is `ajrly.app`.
 
 | VMID    | Name              | Size      | Role                                            |
 | ------- | ----------------- | --------- | ----------------------------------------------- |
-| 111     | infisical-01      | LXC 2c/4G | Infisical (secrets)                             |
+| 111     | infisical-01      | LXC 2c/2G | Infisical (secrets)                             |
 | 112     | gitlab-01         | 4c/12G    | GitLab CE (`gitlab.ajrly.app`)                  |
 | 113     | runner-01         | 2c/4G     | Docker runner for infra jobs (outside k8s)      |
 | 301     | talos-cp01        | 4c/6G     | Control plane + etcd (single member), VIP `.30` |
