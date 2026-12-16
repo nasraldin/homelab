@@ -217,7 +217,7 @@ Canonical namespaces: see `lab-home-gitops/docs/namespace-taxonomy.md`.
 | 5     | Kyverno / Infisical op          | security       |
 | 6     | Longhorn                        | storage        |
 | 7     | CNPG + DB ops                   | database       |
-| 8     | prometheus-stack / Loki / Tempo | observability  |
+| 8     | prometheus-stack / Loki / Alloy | observability  |
 | 9     | Harbor / Verdaccio              | artifacts      |
 | 10    | Keycloak / Sonar (interim)      | apps           |
 | 11    | GitLab Runner                   | gitops         |

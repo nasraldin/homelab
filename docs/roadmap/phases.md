@@ -143,9 +143,7 @@ unless a second S3 domain is needed.
 
 ## Phase 9 — Kubernetes operations
 
-KEDA, ExternalDNS, ESO, Kyverno, Velero. **OpenTelemetry** (Collector → Tempo /
-Prometheus / Loki) is enabled on the **dev-homelab** cluster — see
-[opentelemetry](https://nasraldin.github.io/dev-homelab/architecture/opentelemetry).
+KEDA, ExternalDNS, ESO, Kyverno, Velero. The Talos lab uses Prometheus, Loki and Alloy.
 Longhorn in Phase 6b.
 
 ---

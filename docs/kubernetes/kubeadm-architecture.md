@@ -182,7 +182,7 @@ Install these **before** Harbor, GitLab-in-cluster, or Argo CD app-of-apps. This
 **Defer to Phase 7–9:** Argo CD, Longhorn, Velero, Kyverno, ExternalDNS, ESO,
 and the Prometheus stack. Vault is earlier foundation work.
 
-**Optional later:** MetalLB (only if you skip HAProxy for apps), Gateway API (Cilium), Tempo.
+**Optional later:** MetalLB (only if you skip HAProxy for apps), Gateway API (Cilium).
 
 ---
 
