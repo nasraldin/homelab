@@ -136,8 +136,8 @@
     },
     {
       "component": "gitlab-job-helper",
-      "source": "registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.4.0",
-      "digest": "sha256:13188cca15a2d44fc621d42da4efb42b81c9527e072d07aab29468dea15af831",
+      "source": "registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.7.0",
+      "digest": "sha256:2a69e6be0adcf91963fe976c50afea278316ab4d6c22a2f99759c74c1c68b5db",
       "target": "harbor.ajrly.com/mirror/registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper"
     }
   ],
