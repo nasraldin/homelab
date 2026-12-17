@@ -18,7 +18,7 @@ it does not block machine API calls.
 
 ## Known cluster contracts
 
-- Shared `redis-1.redis.svc.cluster.local:6379` uses DB 0 for Dify and DB 1 for Celery. Harbor owns DBs 2, 5, 6 and 7.
+- Shared `redis.redis.svc.cluster.local:6379` uses DB 0 for Dify and DB 1 for Celery. Harbor owns DBs 2, 5, 6 and 7.
 - The Ajrly `ai` namespace enforces restricted Pod Security. Application pods
   must disable service-account token mounting, use non-root with RuntimeDefault
   seccomp, explicit modest resource bounds, and node label `workload=platform`
