@@ -16,7 +16,7 @@ For the Veeam-style OSS map (PBS, Velero, MinIO), see [backup-platform.md](backu
 
 | Stage       | Hardware                   | Proxmox storage ID | Status                                  |
 | ----------- | -------------------------- | ------------------ | --------------------------------------- |
-| **1 (now)** | 990 PRO `local-backup`     | `local-backup`     | ✅ applied (`daily-all`)                |
+| **1 (now)** | 4 TB Kingston              | `local-backup`     | ✅ applied (`daily-all`)                |
 | **2**       | +OEM 2 TB Slot 3 (`aux01`) | `aux-backup`       | ⏸️ hold — NVMe not installed; IaC ready |
 | **3**       | Dell server                | PBS datastore      | 🔮 design only                          |
 
@@ -26,14 +26,14 @@ Layout: [hardware-and-storage.md](../architecture/hardware-and-storage.md).
 
 ## Stage 1 job (`daily-all`)
 
-| Setting     | Value                                         |
-| ----------- | --------------------------------------------- |
-| Schedule    | 02:00 daily                                   |
-| Mode        | snapshot                                      |
-| Compression | zstd                                          |
-| Retention   | 7 daily, 4 weekly, 3 monthly                  |
-| Storage     | `local-backup` → `/var/lib/vz/backups`        |
-| Guest disks | **`data01` only** — never on backup datastore |
+| Setting     | Value                                      |
+| ----------- | ------------------------------------------ |
+| Schedule    | 02:00 daily                                |
+| Mode        | snapshot                                   |
+| Compression | zstd                                       |
+| Retention   | latest backup per guest                    |
+| Storage     | `local-backup` → `/data01/backups`         |
+| Guest disks | Most share the Kingston with local backups |
 
 **Owner:** `terraform-lab` (`backup.tf`).
 
@@ -67,8 +67,8 @@ ssh pve01 'vzdump --all --mode snapshot --compress zstd --storage local-backup'
 ### Confirm archives landed
 
 ```bash
-ssh pve01 'ls -lth /var/lib/vz/backups/dump | head'
-ssh pve01 'du -sh /var/lib/vz/backups/dump'
+ssh pve01 'ls -lth /data01/backups/dump | head'
+ssh pve01 'du -sh /data01/backups/dump'
 ssh pve01 'pvesm status | grep local-backup'
 ```
 
@@ -103,7 +103,7 @@ If you never restore, you do not have backups — only archives.
 2. Script: `terraform-lab/scripts/mac/migrate-backup-storage.sh`
 3. Terraform: `backup_storage_id = "aux-backup"`
 4. Restore drill on new storage
-5. Cleanup old rpool archives
+5. Clean up superseded archives after verification
 
 [Full migration runbook](https://github.com/nasraldin/terraform-lab/blob/main/docs/runbooks/backup-storage-migration.md)
 

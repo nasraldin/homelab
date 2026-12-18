@@ -39,7 +39,7 @@ You already designed this in **terraform-lab**:
 | --------- | ----------------------------------- |
 | Job       | `daily-all` @ 02:00                 |
 | Mode      | snapshot, zstd                      |
-| Retention | 7 daily / 4 weekly / 3 monthly      |
+| Retention | latest backup per guest             |
 | Target    | `local-backup` → later `aux-backup` |
 
 This is **production-like ops** (schedule, retention, restore drills) without PBS
